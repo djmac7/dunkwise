@@ -6,7 +6,7 @@
 # advertising technology. Contact us at demand@rev.iq
 
 # Version reviq-v1.1
-# Last Updated: November 23, 2026
+# Last Updated: November 30, 2026
 
 ownerdomain=dunkwise.com
 managerdomain=rev.iq
@@ -175,6 +175,10 @@ sharethrough.com, 5670, RESELLER, 060d053dcf45cbf3
 video.unrulymedia.com, 352755262, RESELLER
 inmobi.com, eb00616162ed4785ae9ccb8e7d72f4e5, RESELLER, 83e75a7ae333ca9d
 vidazoo.com, 6759b8d0538eb53cc99dabb6, RESELLER, b6ada874b4d7d0b2
+wovenaudience.com, 1051, RESELLER
+rubiconproject.com, 28673, RESELLER, 0bfd66d529a55807
+risecodes.com, 6a96c62bdd67120001aa344a, RESELLER
+triplelift.com, 14858, RESELLER, 6c33edb13117fd86
 
 # amazon
 aps.amazon.com, bc90e133-c9d1-4a4f-9127-6ef2478418c2, DIRECT
