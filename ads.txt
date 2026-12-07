@@ -6,7 +6,7 @@
 # advertising technology. Contact us at demand@rev.iq
 
 # Version reviq-v1.1
-# Last Updated: December 3, 2026
+# Last Updated: December 7, 2026
 
 ownerdomain=dunkwise.com
 managerdomain=rev.iq
@@ -179,28 +179,10 @@ wovenaudience.com, 1051, RESELLER
 rubiconproject.com, 28673, RESELLER, 0bfd66d529a55807
 risecodes.com, 6a96c62bdd67120001aa344a, RESELLER
 triplelift.com, 14858, RESELLER, 6c33edb13117fd86
+richaudience.com, IzJp6ykuQS, RESELLER
 
 # amazon
 aps.amazon.com, bc90e133-c9d1-4a4f-9127-6ef2478418c2, DIRECT
-
-# apester
-apester.com, 07302, DIRECT
-triplelift.com, 5984, RESELLER, 6c33edb13117fd86
-xandr.com, 13955, RESELLER
-pubmatic.com, 165864, RESELLER, 5d62403b186f2ace
-video.unrulymedia.com, 829160295, RESELLER
-rubiconproject.com, 17178, RESELLER, 0bfd66d529a55807
-zetaglobal.net, 937, RESELLER
-adform.com, 2831, RESELLER, 9f5210a2f0999e32
-smilewanted.com, 4137, RESELLER
-outbrain.com, 00c3f2f972dd2225bfaa95a9838a0aed64, RESELLER
-adagio.io, 1290, RESELLER
-insticator.com, 1ce4cf56-64ad-49f5-a5df-160922a988db, RESELLER, b3511ffcafb23a32
-vdo.ai, 5995, RESELLER
-league-m.de, 106, RESELLER
-richaudience.com, FE7SmWPKQr, RESELLER
-supply.colossusssp.com, 932, RESELLER
-amxrtb.com, 105199329, RESELLER
 
 # blockthrough
 blockthrough.com, 5205627634188288, DIRECT
