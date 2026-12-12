@@ -5,13 +5,13 @@
 # Empowering advertisers and publishers through a new generation of
 # advertising technology. Contact us at demand@rev.iq
 
-# Version reviq-v1.1
-# Last Updated: December 10, 2026
+# Last Updated: December 12, 2026
 
 ownerdomain=dunkwise.com
 managerdomain=rev.iq
 
 rev.iq, QDBP1m6dFbh1BqH_xmuGvzmTK3Q, DIRECT
+
 google.com, pub-6729046591418183, DIRECT, f08c47fec0942fa0
 google.com, pub-8106464143521063, DIRECT, f08c47fec0942fa0
 
